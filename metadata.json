@@ -1,0 +1,6 @@
+{
+  "name": "Seminary Studio",
+  "description": "A self-paced 12-week M.Div.-style theology study, research, and active-recall dashboard with syllabus tracking, tradition comparisons, flashcards, research vault, and Gemini Study Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
